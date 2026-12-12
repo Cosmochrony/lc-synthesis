@@ -11,8 +11,8 @@ question of the Cosmochrony framework: **where does the Lorentz factor
 $\gamma = (1 - \beta^2)^{-1/2}$ come from, if Lorentzian geometry is not assumed
 as fundamental?**
 
-The answer is that $\gamma$ is read as the temporal residual of the bounded Born-Infeld capacity budget of
-admissible projection, then placed in the observer-transform structure of special relativity through a
+The answer is that $\gamma$ is read as the temporal residual of the quadratic capacity budget of admissible
+projection (a hypothesis postulated in LorCap, motivated by the capacity axiom [A-cap] but not derived from it), then placed in the observer-transform structure of special relativity through a
 supplied Lorentzian co-metric of the conditional form of Q11,
 $g^{\mu\nu} = \mathrm{diag}(-A_\tau, 2\lambda, 2\lambda, 2\lambda)$, whose two coefficients are independent and
 fixed by no source. The link is one named hypothesis, **[H-cone]**: the light-cone speed of the co-metric
